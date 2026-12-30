@@ -4,4 +4,4 @@ I'm a first-year Math/BBA double degree student at Waterloo and Laurier, interes
 
 - I use Python, and I'm learning SQL and Power BI
 - First project coming soon
-- Looking for a Spring 2027 co-op in consulting or business analysis
+- Looking for a Spring 2027 co-op
